@@ -12,7 +12,7 @@
 
 Hago juegos y también lo que los lleva hasta el jugador: **pruebas automáticas, builds y publicación en tiendas**.
 
-En el estudio somos once personas y ya publicamos tres juegos. Además desarrollo backend y web con Go, TypeScript, Java y Angular.
+En el estudio somos once personas y ya publicamos cuatro juegos. Además desarrollo backend y web con Go, TypeScript, Java y Angular.
 
 📍 Colombia • 🗣️ Español nativo, inglés C1
 
@@ -27,6 +27,7 @@ En el estudio somos once personas y ya publicamos tres juegos. Además desarroll
 - 🍧 **[Cholao](https://github.com/Archives-Videogames-Studio/CholaoJam)** — Atiende un puesto de cholados y prepara cada pedido con minijuegos. 🏆 **"Mejor Uso del Tema" en la Cali Game Jam 2025**, hoy en beta cerrada en Google Play. [▶️ Jugar](https://archivesstudio.itch.io/cholao)
 - ⚔️ **[One Room, Three Waves](https://github.com/maikreyes/RogueLike-MVP)** — Roguelike pequeño, en etapa temprana, con un pipeline completo: tests, builds para Android, iOS y WebGL, y prueba en emulador antes de publicar.
 - 🏛️ **[City Builders](https://archivesstudio.itch.io/city-builders)** — Mi proyecto de grado, dedicado a preservar el patrimonio cultural tangible de Bugalagrande.
+- ❄️ **[Tinsel Trouble](https://archivesstudio.itch.io/tinseltrouble)** — Eres un duende que rueda una bola de nieve hasta llevarse la aldea entera. Hecho entre dos personas para la Jame Gam Christmas Edition: **Top 20 en diversión entre 88 juegos**. [▶️ Jugar](https://archivesstudio.itch.io/tinseltrouble)
 
 #### 💻 Backend y web
 
