@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Michael Reyes: desarrollador de videojuegos en Unity, full stack, CI/CD para juegos móviles y cofundador de archi.vs" width="100%">
+  <img src="./banner.svg" alt="Michael Reyes, Maik en archi.vs: desarrollo de videojuegos en Unity, full stack y automatización de builds y tests" width="100%">
 </p>
 
 <p align="center">
